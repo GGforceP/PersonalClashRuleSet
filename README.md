@@ -92,6 +92,9 @@ Sub-Store 项目：[sub-store-org/Sub-Store](https://github.com/sub-store-org/Su
 
 ## 📝 更新日志
 
+2026-12-12：  
+`Rules/AI-Spc.yaml` 新增 `+.superbot.gg`，覆盖 Superbot 主域名及其子域名，统一分流至 `常用AI`，避免落入 `MATCH` 保底规则。
+
 2026-11-18：  
 `Rules/Proxy_Domain.yaml` 新增 `+.uhdpaper.com`，覆盖网站主域名及 `img`、`www` 等子域名，指定走 `区域选择`。
 
