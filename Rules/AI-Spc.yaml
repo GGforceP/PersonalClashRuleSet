@@ -6,6 +6,7 @@ payload:
   # 小众 AI 服务
   - "+.hotaifree.com"
   - "+.tujie.ai"
+  - "+.superbot.gg"
 
   # Codex 使用监控 / 重置状态服务
   - "+.codexradar.com"
