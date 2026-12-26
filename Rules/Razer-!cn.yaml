@@ -1,0 +1,34 @@
+# 2026-12-26 通过阿里公共 DNS 查询 A 和 AAAA，ECS 使用上海、广东网段，IPinfo 判断归属。
+# 仅精确匹配两组样本均解析到中国大陆以外的主机。CDN 调度可能变化。
+payload:
+  # 雷云、账号及通知
+  - "apps.razer.com"
+  - "notification-svc-assets.razer.com"
+  - "razerid.razer.com"
+  - "razerid.razerzone.com"
+  - "maxineapi.razersynapse.com"
+  - "pubsub.razersynapse.com"
+  - "pubsub-api.razersynapse.com"
+  - "feedback.razersynapse.com"
+
+  # 服务接口
+  - "api.razer.com"
+  - "razerapi.com"
+  - "albedozero.razerapi.com"
+  - "anne-gors.razerapi.com"
+  - "manifest.razerapi.com"
+  - "pubsub-api.razerapi.com"
+  - "rzrgeoip2.razerapi.com"
+  - "tos.razerapi.com"
+
+  # 网站、社区和支持
+  - "razer.com"
+  - "www.razer.com"
+  - "cn.razer.com"
+  - "www.razerzone.com"
+  - "gold.razer.com"
+  - "insider.razer.com"
+  - "mysupport.razer.com"
+  - "support.razer.com"
+  - "razersupport.com"
+  - "drivers.razersupport.com"

@@ -20,6 +20,7 @@ PersonalClashRuleSet/
     ├── Microsoft_Designer.yaml
     ├── Microsoft_Edge_NewTab.yaml
     ├── Proxy_Domain.yaml
+    ├── Razer-!cn.yaml
     └── Yandex.yaml
 ```
 
@@ -91,6 +92,9 @@ Sub-Store 项目：[sub-store-org/Sub-Store](https://github.com/sub-store-org/Su
 - [Sub-Store](https://github.com/sub-store-org/Sub-Store)
 
 ## 📝 更新日志
+
+2026-12-26  
+新增 [Razer-!cn](Rules/Razer-!cn.yaml)，三份配置均在国内直连规则前将命中的雷云、雷蛇账号和网站域名交给 `Razer!cn`。默认使用「区域选择」，其后依次为香港节点、美国节点和其他选项。规则按域名精确匹配，CDN 解析结果可能随地区和时间变化。
 
 2026-12-12：  
 `Rules/AI-Spc.yaml` 新增 `+.superbot.gg`，覆盖 Superbot 主域名及其子域名，统一分流至 `常用AI`，避免落入 `MATCH` 保底规则。
